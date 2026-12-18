@@ -14,7 +14,7 @@ brew tap moond4rk/tap
 |---------|-------------|
 | [ccstatus](https://github.com/moonD4rk/ccstatus) | Customizable status line formatter for Claude Code CLI |
 | [keychainbreaker](https://github.com/moonD4rk/keychainbreaker) | Extract credentials from macOS Keychain files |
-| [things3](https://github.com/moonD4rk/things3) | CLI for Things 3 task manager on macOS |
+| [things3](https://github.com/moonD4rk/things3) | Things 3 for AI agents: MCP tools and a command line over the Mac app or Things Cloud |
 
 ### ccstatus
 
@@ -33,3 +33,5 @@ brew install moond4rk/tap/keychainbreaker
 ```bash
 brew install moond4rk/tap/things3
 ```
+
+Installs on macOS and Linux, with Node as a dependency.

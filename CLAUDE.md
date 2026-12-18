@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-This is a Homebrew tap repository (`moonD4rk/homebrew-tap`) that hosts Formula files for installing CLI tools via `brew tap moond4rk/tap`. Formula files may be updated automatically by CI/CD tools (e.g., GoReleaser) from upstream project releases, or manually maintained.
+This is a Homebrew tap repository (`moonD4rk/homebrew-tap`) that hosts Formula files for installing CLI tools via `brew tap moond4rk/tap`. Formula files may be updated automatically by CI/CD tools (GoReleaser, or the Release workflow of `moonD4rk/things3`) from upstream project releases, or manually maintained.
 
 ## Repository Structure
 
@@ -41,5 +41,6 @@ brew test <name>
 ## Conventions
 
 - Archive naming: `<name>_macos_m1.tar.gz` (ARM64), `<name>_macos_intel.tar.gz` (x86_64)
-- All formulas target macOS only (darwin)
+- Formulas built from release archives target macOS only (darwin)
 - Use `on_arm`/`on_intel` blocks for architecture-specific download URLs and checksums
+- `Formula/things3.rb` is the exception: it installs the npm package `@moond4rk/things3` with `depends_on "node"`, on macOS and Linux alike. The Release workflow of `moonD4rk/things3` writes it, so change its template there, not the file here
