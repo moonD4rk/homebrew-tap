@@ -5,21 +5,21 @@
 class HackBrowserData < Formula
   desc "Extract and decrypt browser data from multiple browsers"
   homepage "https://github.com/moonD4rk/HackBrowserData"
-  version "1.2.0"
+  version "1.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/moonD4rk/HackBrowserData/releases/download/v1.2.0/hack-browser-data-osx-64bit.tar.gz"
-      sha256 "9ee878302c893d4d13b4698bc4c48bdc41d3b148a9727da9fc4a5ef024c31356"
+      url "https://github.com/moonD4rk/HackBrowserData/releases/download/v1.3.0/hack-browser-data-osx-64bit.tar.gz"
+      sha256 "103c44e3ceaeff43ea5c6c8447c8ec48d2d0f41014848a78bbab84e702c7cc12"
 
       define_method(:install) do
         bin.install "hack-browser-data"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/moonD4rk/HackBrowserData/releases/download/v1.2.0/hack-browser-data-osx-arm64.tar.gz"
-      sha256 "844e404573b2ad7333547149c2525a1b15af413add8f50332aa8b7ddb6050172"
+      url "https://github.com/moonD4rk/HackBrowserData/releases/download/v1.3.0/hack-browser-data-osx-arm64.tar.gz"
+      sha256 "93d28b23b7750a6fcc57e18060cfc50c6a705c267ce92aeb1eed58aa9b3d1e63"
 
       define_method(:install) do
         bin.install "hack-browser-data"
@@ -29,22 +29,22 @@ class HackBrowserData < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/moonD4rk/HackBrowserData/releases/download/v1.2.0/hack-browser-data-linux-64bit.tar.gz"
-      sha256 "d56575c3866dba5db4396b6da2cfa44587608093373fa84edc9e4d6df2f77e96"
+      url "https://github.com/moonD4rk/HackBrowserData/releases/download/v1.3.0/hack-browser-data-linux-64bit.tar.gz"
+      sha256 "57bb351549e937148ee864b3a8fed8fecc478e3c658f2e2a5b936aa75c14a68b"
       define_method(:install) do
         bin.install "hack-browser-data"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/moonD4rk/HackBrowserData/releases/download/v1.2.0/hack-browser-data-linux-arm.tar.gz"
-      sha256 "ec97a988a398dd157617178f635dba20d4291d85f1173aef29b12327dc015c4f"
+      url "https://github.com/moonD4rk/HackBrowserData/releases/download/v1.3.0/hack-browser-data-linux-arm.tar.gz"
+      sha256 "a1e8b4f371fb915786c97e32fe4f76c3d75e2f9fea9d3e31afca0e609ee668fd"
       define_method(:install) do
         bin.install "hack-browser-data"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/moonD4rk/HackBrowserData/releases/download/v1.2.0/hack-browser-data-linux-arm64.tar.gz"
-      sha256 "c6e63be643e6cd02520e9955dd1f9343403e5bb8e13cfe5a8dd2d88cd09ccde7"
+      url "https://github.com/moonD4rk/HackBrowserData/releases/download/v1.3.0/hack-browser-data-linux-arm64.tar.gz"
+      sha256 "d745670c21cbe6221c341f13420a18583d5a228d6af1add6518b29a0386b7ab6"
       define_method(:install) do
         bin.install "hack-browser-data"
       end
